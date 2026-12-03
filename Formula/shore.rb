@@ -4,8 +4,8 @@ class Shore < Formula
   desc "Terminal chat client for the shore AI character engine"
   homepage "https://github.com/mythofmeat/shore"
   url "https://github.com/mythofmeat/shore.git",
-      tag:      "v4.74.0",
-      revision: "0a44912ee3d2160d624fc11d990293f9f1ce8bda"
+      tag:      "v4.74.1",
+      revision: "fc233d26a1a0dc9b1cc422329739f2e82ce1efa3"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
