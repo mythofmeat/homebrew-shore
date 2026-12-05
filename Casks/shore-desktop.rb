@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "shore-desktop" do
-  version "4.77.1"
-  sha256 "43f0324383580e158a26bc912113a08fbff5329cabebdd9d8bc046e35993d689"
+  version "4.78.0"
+  sha256 "6d2725a7d587049fb6b638eea38c53866f432bd077e26e1b5ea4e0e3565aeba5"
 
   url "https://github.com/mythofmeat/shore/releases/download/v#{version}/Shore-#{version}-arm64.zip"
   name "Shore"
