@@ -4,15 +4,17 @@ class Shore < Formula
   desc "Terminal chat client for the shore AI character engine"
   homepage "https://github.com/mythofmeat/shore"
   url "https://github.com/mythofmeat/shore.git",
-      tag:      "v4.75.2",
-      revision: "9fb35ff8448e68c15947f9d7e4f9752e9ac6c13b"
+      tag:      "v4.76.0",
+      revision: "cd2e860c2e1941ba989af1755bc7e4011acfcb3f"
   license any_of: ["MIT", "Apache-2.0"]
 
-  depends_on "rust" => :build
+  depends_on "oven-sh/bun/bun" => :build
 
   def install
-    cd "client" do
-      system "cargo", "install", "--root", prefix, "--path", "shore-cli"
+    cd "daemon" do
+      system "bun", "install", "--frozen-lockfile"
+      system "bun", "run", "build:shore"
+      bin.install "dist/shore"
     end
 
     generate_completions_from_executable(bin/"shore", "completions")
